@@ -1,0 +1,32 @@
+[
+  {
+    "id": "M001",
+    "name": "Microprocessor Core X1",
+    "category": "Electronics",
+    "uom": "PC"
+  },
+  {
+    "id": "M002",
+    "name": "Steel Sheet Grade A",
+    "category": "Raw Materials",
+    "uom": "KG"
+  },
+  {
+    "id": "M003",
+    "name": "Copper Wire 2.5mm",
+    "category": "Raw Materials",
+    "uom": "M"
+  },
+  {
+    "id": "M004",
+    "name": "Recycled Cardboard Box",
+    "category": "Packaging",
+    "uom": "PC"
+  },
+  {
+    "id": "M005",
+    "name": "Lithium Ion Battery Cell",
+    "category": "Electronics",
+    "uom": "PC"
+  }
+]

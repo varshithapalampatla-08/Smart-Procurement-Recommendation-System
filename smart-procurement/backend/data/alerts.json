@@ -1,0 +1,29 @@
+[
+  {
+    "id": "AL001",
+    "vendorId": "V003",
+    "alertType": "Delivery Delay",
+    "severity": "Medium",
+    "message": "Average delivery days for Shenzhen Precision (V003) on Steel Sheet M002 has increased to 18 days (target < 7 days).",
+    "date": "2026-04-02",
+    "resolved": false
+  },
+  {
+    "id": "AL002",
+    "vendorId": "V006",
+    "alertType": "Quality Defect",
+    "severity": "High",
+    "message": "Alpha Manufacturing (V006) received a Quality Rating of 2/5 for purchase P016.",
+    "date": "2026-04-20",
+    "resolved": false
+  },
+  {
+    "id": "AL003",
+    "vendorId": "V002",
+    "alertType": "Price Increase",
+    "severity": "Low",
+    "message": "Price for Copper Wire M003 spike of +20.8% detected in recent purchase P020 ($14.50 vs avg $12.00).",
+    "date": "2026-04-10",
+    "resolved": false
+  }
+]

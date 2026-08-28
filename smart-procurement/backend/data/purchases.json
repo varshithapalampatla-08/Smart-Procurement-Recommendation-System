@@ -1,0 +1,242 @@
+[
+  {
+    "id": "P001",
+    "vendorId": "V001",
+    "materialId": "M001",
+    "quantity": 500,
+    "unitPrice": 45,
+    "deliveryDays": 2,
+    "qualityRating": 5,
+    "purchaseDate": "2026-01-10"
+  },
+  {
+    "id": "P002",
+    "vendorId": "V002",
+    "materialId": "M001",
+    "quantity": 500,
+    "unitPrice": 38,
+    "deliveryDays": 5,
+    "qualityRating": 4,
+    "purchaseDate": "2026-01-15"
+  },
+  {
+    "id": "P003",
+    "vendorId": "V003",
+    "materialId": "M001",
+    "quantity": 500,
+    "unitPrice": 28,
+    "deliveryDays": 14,
+    "qualityRating": 4,
+    "purchaseDate": "2026-01-20"
+  },
+  {
+    "id": "P004",
+    "vendorId": "V004",
+    "materialId": "M001",
+    "quantity": 500,
+    "unitPrice": 42,
+    "deliveryDays": 3,
+    "qualityRating": 5,
+    "purchaseDate": "2026-02-05"
+  },
+  {
+    "id": "P005",
+    "vendorId": "V006",
+    "materialId": "M001",
+    "quantity": 500,
+    "unitPrice": 34,
+    "deliveryDays": 8,
+    "qualityRating": 2,
+    "purchaseDate": "2026-02-12"
+  },
+  {
+    "id": "P006",
+    "vendorId": "V001",
+    "materialId": "M001",
+    "quantity": 1000,
+    "unitPrice": 43,
+    "deliveryDays": 3,
+    "qualityRating": 5,
+    "purchaseDate": "2026-03-01"
+  },
+  {
+    "id": "P007",
+    "vendorId": "V002",
+    "materialId": "M001",
+    "quantity": 1000,
+    "unitPrice": 37,
+    "deliveryDays": 6,
+    "qualityRating": 4,
+    "purchaseDate": "2026-03-10"
+  },
+  {
+    "id": "P008",
+    "vendorId": "V003",
+    "materialId": "M001",
+    "quantity": 1000,
+    "unitPrice": 27,
+    "deliveryDays": 15,
+    "qualityRating": 3,
+    "purchaseDate": "2026-03-15"
+  },
+  {
+    "id": "P009",
+    "vendorId": "V004",
+    "materialId": "M001",
+    "quantity": 1000,
+    "unitPrice": 41,
+    "deliveryDays": 3,
+    "qualityRating": 5,
+    "purchaseDate": "2026-04-05"
+  },
+  {
+    "id": "P010",
+    "vendorId": "V006",
+    "materialId": "M001",
+    "quantity": 800,
+    "unitPrice": 35.5,
+    "deliveryDays": 7,
+    "qualityRating": 3,
+    "purchaseDate": "2026-04-18"
+  },
+  {
+    "id": "P011",
+    "vendorId": "V001",
+    "materialId": "M002",
+    "quantity": 2000,
+    "unitPrice": 4.5,
+    "deliveryDays": 4,
+    "qualityRating": 5,
+    "purchaseDate": "2026-01-22"
+  },
+  {
+    "id": "P012",
+    "vendorId": "V002",
+    "materialId": "M002",
+    "quantity": 2000,
+    "unitPrice": 4.1,
+    "deliveryDays": 6,
+    "qualityRating": 4,
+    "purchaseDate": "2026-02-01"
+  },
+  {
+    "id": "P013",
+    "vendorId": "V003",
+    "materialId": "M002",
+    "quantity": 3000,
+    "unitPrice": 3.2,
+    "deliveryDays": 12,
+    "qualityRating": 4,
+    "purchaseDate": "2026-02-15"
+  },
+  {
+    "id": "P014",
+    "vendorId": "V001",
+    "materialId": "M002",
+    "quantity": 2000,
+    "unitPrice": 4.45,
+    "deliveryDays": 3,
+    "qualityRating": 5,
+    "purchaseDate": "2026-03-22"
+  },
+  {
+    "id": "P015",
+    "vendorId": "V003",
+    "materialId": "M002",
+    "quantity": 4000,
+    "unitPrice": 3.5,
+    "deliveryDays": 18,
+    "qualityRating": 3,
+    "purchaseDate": "2026-04-02"
+  },
+  {
+    "id": "P016",
+    "vendorId": "V006",
+    "materialId": "M002",
+    "quantity": 1500,
+    "unitPrice": 3.9,
+    "deliveryDays": 4,
+    "qualityRating": 2,
+    "purchaseDate": "2026-04-20"
+  },
+  {
+    "id": "P017",
+    "vendorId": "V002",
+    "materialId": "M003",
+    "quantity": 1500,
+    "unitPrice": 12,
+    "deliveryDays": 5,
+    "qualityRating": 4,
+    "purchaseDate": "2026-02-28"
+  },
+  {
+    "id": "P018",
+    "vendorId": "V004",
+    "materialId": "M003",
+    "quantity": 1500,
+    "unitPrice": 13.5,
+    "deliveryDays": 2,
+    "qualityRating": 5,
+    "purchaseDate": "2026-03-05"
+  },
+  {
+    "id": "P019",
+    "vendorId": "V003",
+    "materialId": "M003",
+    "quantity": 2000,
+    "unitPrice": 9.8,
+    "deliveryDays": 11,
+    "qualityRating": 4,
+    "purchaseDate": "2026-03-12"
+  },
+  {
+    "id": "P020",
+    "vendorId": "V002",
+    "materialId": "M003",
+    "quantity": 1500,
+    "unitPrice": 14.5,
+    "deliveryDays": 6,
+    "qualityRating": 4,
+    "purchaseDate": "2026-04-10"
+  },
+  {
+    "id": "P021",
+    "vendorId": "V002",
+    "materialId": "M004",
+    "quantity": 5000,
+    "unitPrice": 0.85,
+    "deliveryDays": 7,
+    "qualityRating": 4,
+    "purchaseDate": "2026-03-25"
+  },
+  {
+    "id": "P022",
+    "vendorId": "V003",
+    "materialId": "M004",
+    "quantity": 8000,
+    "unitPrice": 0.6,
+    "deliveryDays": 10,
+    "qualityRating": 4,
+    "purchaseDate": "2026-04-05"
+  },
+  {
+    "id": "P023",
+    "vendorId": "V001",
+    "materialId": "M005",
+    "quantity": 1000,
+    "unitPrice": 15,
+    "deliveryDays": 3,
+    "qualityRating": 5,
+    "purchaseDate": "2026-03-30"
+  },
+  {
+    "id": "P024",
+    "vendorId": "V004",
+    "materialId": "M005",
+    "quantity": 1000,
+    "unitPrice": 14.8,
+    "deliveryDays": 4,
+    "qualityRating": 5,
+    "purchaseDate": "2026-04-12"
+  }
+]

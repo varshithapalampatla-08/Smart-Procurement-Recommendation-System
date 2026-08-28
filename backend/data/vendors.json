@@ -1,0 +1,65 @@
+[
+  {
+    "id": "V001",
+    "name": "Apex Industrial Solutions",
+    "contactName": "Hans Becker",
+    "phone": "+49 89 123456",
+    "email": "h.becker@apex-industrial.de",
+    "location": "Munich, Germany",
+    "status": "Active"
+  },
+  {
+    "id": "V002",
+    "name": "Global Logistics & Parts",
+    "contactName": "Sarah Connor",
+    "phone": "+1 312 555 0199",
+    "email": "sconnor@global-parts.com",
+    "location": "Chicago, USA",
+    "status": "Active"
+  },
+  {
+    "id": "V003",
+    "name": "Shenzhen Precision Components",
+    "contactName": "Wei Chen",
+    "phone": "+86 755 8888 9999",
+    "email": "w.chen@sz-precision.cn",
+    "location": "Shenzhen, China",
+    "status": "Active"
+  },
+  {
+    "id": "V004",
+    "name": "Reliable Supply Corp",
+    "contactName": "Kenji Sato",
+    "phone": "+81 3 5555 6666",
+    "email": "k.sato@reliable-supply.co.jp",
+    "location": "Tokyo, Japan",
+    "status": "Active"
+  },
+  {
+    "id": "V005",
+    "name": "EuroParts GmbH",
+    "contactName": "Dieter Meyer",
+    "phone": "+49 711 765432",
+    "email": "d.meyer@europarts.de",
+    "location": "Stuttgart, Germany",
+    "status": "Inactive"
+  },
+  {
+    "id": "V006",
+    "name": "Alpha Manufacturing",
+    "contactName": "John Doe",
+    "phone": "+1 617 555 9012",
+    "email": "j.doe@alphamanufacturing.com",
+    "location": "Boston, USA",
+    "status": "Active"
+  },
+  {
+    "name": "LAVANYA ",
+    "contactName": "6281355371",
+    "phone": "",
+    "email": "lavanyap@gmail.com",
+    "location": "HYDERABAD ,TELANGANA",
+    "status": "Active",
+    "id": "V007"
+  }
+]

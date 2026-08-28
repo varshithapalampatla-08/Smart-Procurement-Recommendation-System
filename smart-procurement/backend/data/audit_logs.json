@@ -1,0 +1,155 @@
+[
+  {
+    "id": "A012",
+    "timestamp": "2026-08-11T05:05:39.465Z",
+    "userId": "usr_mgr",
+    "userRole": "Procurement Manager",
+    "action": "LOGIN",
+    "entity": "Auth",
+    "details": "SAP NetWeaver logon successful (Client 100)"
+  },
+  {
+    "id": "A011",
+    "timestamp": "2026-08-02T09:13:50.604Z",
+    "userId": "varshitha",
+    "userRole": "Guest",
+    "action": "LOGIN_FAILED",
+    "entity": "Auth",
+    "details": "Failed logon attempt for user: varshitha"
+  },
+  {
+    "id": "A010",
+    "timestamp": "2026-07-15T14:23:05.971Z",
+    "userId": "usr_mgr",
+    "userRole": "Procurement Manager",
+    "action": "RECOMMENDATION",
+    "entity": "Engine",
+    "details": "Generated vendor recommendation for material M005, quantity 10. Top choice: Apex Industrial Solutions"
+  },
+  {
+    "id": "A009",
+    "timestamp": "2026-07-15T14:22:48.933Z",
+    "userId": "usr_mgr",
+    "userRole": "Procurement Manager",
+    "action": "RECOMMENDATION",
+    "entity": "Engine",
+    "details": "Generated vendor recommendation for material M005, quantity 10. Top choice: Apex Industrial Solutions"
+  },
+  {
+    "id": "A001",
+    "timestamp": "2026-04-20T10:15:30Z",
+    "userId": "usr_mgr",
+    "userRole": "Procurement Manager",
+    "action": "CREATE",
+    "entity": "Material",
+    "details": "Added Lithium Ion Battery Cell (M005)"
+  },
+  {
+    "id": "A002",
+    "timestamp": "2026-04-20T11:00:12Z",
+    "userId": "usr_adm",
+    "userRole": "Vendor Administrator",
+    "action": "UPDATE",
+    "entity": "Vendor",
+    "details": "Deactivated EuroParts GmbH (V005) due to vendor audit failure."
+  },
+  {
+    "id": "A003",
+    "timestamp": "2026-06-02T15:28:44.486Z",
+    "userId": "usr_exec",
+    "userRole": "Procurement Executive",
+    "action": "UNAUTHORIZED_ACCESS",
+    "entity": "API",
+    "details": "Attempted to access restricted resource: /api/audit-logs"
+  },
+  {
+    "id": "A004",
+    "timestamp": "2026-06-02T15:28:45.073Z",
+    "userId": "usr_mgr",
+    "userRole": "Procurement Manager",
+    "action": "RECOMMENDATION",
+    "entity": "Engine",
+    "details": "Generated vendor recommendation for material M001, quantity 500. Top choice: Apex Industrial Solutions"
+  },
+  {
+    "id": "A005",
+    "timestamp": "2026-07-14T14:57:44.706Z",
+    "userId": "usr_exec",
+    "userRole": "Procurement Executive",
+    "action": "UNAUTHORIZED_ACCESS",
+    "entity": "API",
+    "details": "Attempted to access restricted resource: /api/audit-logs"
+  },
+  {
+    "id": "A006",
+    "timestamp": "2026-07-14T14:57:45.119Z",
+    "userId": "usr_mgr",
+    "userRole": "Procurement Manager",
+    "action": "RECOMMENDATION",
+    "entity": "Engine",
+    "details": "Generated vendor recommendation for material M001, quantity 500. Top choice: Apex Industrial Solutions"
+  },
+  {
+    "id": "A007",
+    "timestamp": "2026-07-15T14:20:35.811Z",
+    "userId": "usr_mgr",
+    "userRole": "Procurement Manager",
+    "action": "RECOMMENDATION",
+    "entity": "Engine",
+    "details": "Generated vendor recommendation for material M004, quantity 50. Top choice: Shenzhen Precision Components"
+  },
+  {
+    "id": "A008",
+    "timestamp": "2026-07-15T14:21:44.778Z",
+    "userId": "usr_mgr",
+    "userRole": "System",
+    "action": "CREATE",
+    "entity": "Vendor",
+    "details": "Created record with ID V007: LAVANYA "
+  },
+  {
+    "id": "A013",
+    "timestamp": "2026-08-11T05:21:54.914Z",
+    "userId": "usr_exec",
+    "userRole": "Procurement Executive",
+    "action": "ROLE_SWITCH",
+    "entity": "Auth",
+    "details": "Switched role context to Procurement Executive"
+  },
+  {
+    "id": "A014",
+    "timestamp": "2026-08-11T05:22:47.416Z",
+    "userId": "usr_adm",
+    "userRole": "Vendor Administrator",
+    "action": "ROLE_SWITCH",
+    "entity": "Auth",
+    "details": "Switched role context to Vendor Administrator"
+  },
+  {
+    "id": "A015",
+    "timestamp": "2026-08-11T05:30:26.893Z",
+    "userId": "usr_adm",
+    "userRole": "Vendor Administrator",
+    "action": "LOGIN",
+    "entity": "Auth",
+    "details": "SAP NetWeaver logon successful (Client 100)"
+  },
+  {
+    "id": "A016",
+    "timestamp": "2026-08-11T05:30:34.576Z",
+    "userId": "usr_exec",
+    "userRole": "Procurement Executive",
+    "action": "LOGIN",
+    "entity": "Auth",
+    "details": "SAP NetWeaver logon successful (Client 100)"
+  },
+  {
+    "id": "A017",
+    "timestamp": "2026-08-11T05:31:03.106Z",
+    "userId": "usr_mgr",
+    "userRole": "Procurement Manager",
+    "action": "LOGIN",
+    "entity": "Auth",
+    "details": "SAP NetWeaver logon successful (Client 100)"
+  }
+]
